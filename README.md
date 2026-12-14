@@ -15,6 +15,7 @@ An Android medication reminder
 - التنبيه يتكرر كل 10 دقائق حتى تؤكد، مع أزرار في الإشعار: تناولتها / تأجيل / إيقاف مؤقت.
 - ساعات نوم يتباعد فيها التنبيه إلى كل ساعتين، بصوت أو بصمت.
 - تحذير عند أخذ الجرعة مبكراً، وعدّاد تنازلي ومؤشر تقدّم لكل دواء، وسجل للجرعات.
+- تختار نوع العلاج (حبوب، شراب، بخاخ، قطرة...) فتظهر العبارات مناسبة له: «حان وقت البخاخ».
 - عربي وإنجليزي، وكل البيانات تبقى على جهازك.
 
 </div>
@@ -23,17 +24,20 @@ An Android medication reminder
 - Reminders repeat every 10 minutes until confirmed, with Taken / Snooze / Pause buttons in the notification.
 - Sleep hours space reminders to every 2 hours, with or without sound.
 - Early-dose warning, a countdown and progress ring per medicine, and a dose history.
+- Pick the medicine type (tablet, syrup, inhaler, drops...) and the wording follows: "Time for your inhaler".
 - Arabic and English. All data stays on your device.
 
 ## لقطات الشاشة · Screenshots
 
 | الرئيسية | إضافة دواء | السجل | الإعدادات |
 |:---:|:---:|:---:|:---:|
-| <img src="screenshots/ar_1_home.png" width="200"> | <img src="screenshots/ar_2_add.png" width="200"> | <img src="screenshots/ar_3_history.png" width="200"> | <img src="screenshots/ar_4_settings.png" width="200"> |
+| <img src="screenshots/ar_1_home.png" width="200"> | <img src="screenshots/ar_2_add.png" width="200"> | <img src="screenshots/ar_3_history.png" width="200"> | <img src="screenshots/ar_5_about.png" width="200"> |
+
+<p align="center"><b>التنبيه بأزراره</b><br><img src="screenshots/ar_6_notification.png" width="480"></p>
 
 | Home | Add medicine | History | Settings |
 |:---:|:---:|:---:|:---:|
-| <img src="screenshots/en_1_home.png" width="200"> | <img src="screenshots/en_2_add.png" width="200"> | <img src="screenshots/en_3_history.png" width="200"> | <img src="screenshots/en_4_settings.png" width="200"> |
+| <img src="screenshots/en_1_home.png" width="200"> | <img src="screenshots/en_2_add.png" width="200"> | <img src="screenshots/en_3_history.png" width="200"> | <img src="screenshots/en_5_about.png" width="200"> |
 
 ## روابط · Links
 
