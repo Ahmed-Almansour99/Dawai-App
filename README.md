@@ -16,6 +16,7 @@ An Android medication reminder
 - ساعات نوم يتباعد فيها التنبيه إلى كل ساعتين، بصوت أو بصمت.
 - تحذير عند أخذ الجرعة مبكراً، وعدّاد تنازلي ومؤشر تقدّم لكل دواء، وسجل للجرعات.
 - تختار نوع العلاج (حبوب، شراب، بخاخ، قطرة...) فتظهر العبارات مناسبة له: «حان وقت البخاخ».
+- صورة لكل دواء تظهر على البطاقة وفي التنبيه، وتبقى على جهازك.
 - أدوية العائلة: تضيف أفراد عائلتك وتحدد لمن كل دواء، وتظهر التذكيرات باسمه.
 - مواعيد ثابتة كل يوم، وتتبّع الكمية المتبقية، ومشاركة السجل، وودجت للشاشة الرئيسية.
 - عربي وإنجليزي، وكل البيانات تبقى على جهازك.
@@ -27,6 +28,7 @@ An Android medication reminder
 - Sleep hours space reminders to every 2 hours, with or without sound.
 - Early-dose warning, a countdown and progress ring per medicine, and a dose history.
 - Pick the medicine type (tablet, syrup, inhaler, drops...) and the wording follows: "Time for your inhaler".
+- A photo for each medicine, shown on its card and in the reminder, kept on your device.
 - Family medicines: add family members, choose who each medicine is for, and reminders show their name.
 - Fixed daily times, supply tracking, history sharing and a home screen widget.
 - Arabic and English. All data stays on your device.
