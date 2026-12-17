@@ -9,6 +9,10 @@
 An Android medication reminder
 </p>
 
+<p align="center">
+  <img src="screenshots/feature_graphic.png" width="720" alt="Dawai feature graphic">
+</p>
+
 <div dir="rtl">
 
 - الجرعة القادمة تُحسب من **وقت تأكيدك** للجرعة الحالية.
